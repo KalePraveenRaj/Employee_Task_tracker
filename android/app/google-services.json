@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "550856506930",
+    "project_id": "employee-task-tracker-8b0e1",
+    "storage_bucket": "employee-task-tracker-8b0e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550856506930:android:f52a093f7c79bb4e0d862b",
+        "android_client_info": {
+          "package_name": "com.example.employee_task_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeAI2KWMX4zShBFj0RBXs0klTR6KrBnMs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
